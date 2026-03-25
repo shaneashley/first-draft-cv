@@ -1,0 +1,360 @@
+
+* {
+    box-sizing: border-box;
+  }
+
+body {
+    box-sizing: border-box;
+    background: rgb(196, 152, 152);
+    color: #000;
+    font-family: "Inter", sans-serif;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+h2 {
+    font-size: 20px;
+    transition: transform 0.2s ease;
+}
+
+
+h2 a:hover {
+        font-size: 25px;
+        transform: scale(1.2);
+        color: #396485;
+      }
+
+
+h3 {
+    font-size: 20px;
+}
+
+h4 { 
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+p {
+    color: rgb(62, 60, 60);
+}
+
+.container {
+    padding: 2% 5%;
+}
+
+.top_section { 
+    height: 10px;
+}
+
+.name_section {
+    padding: 2%;
+    padding-left: 0;
+}
+
+.portfolio_tag {
+        padding-top: 10%;
+        /* padding-top: 15%; */
+        padding-left: 0;
+        padding-bottom: 0;
+}
+
+.where_to_find_me_section {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    font-weight: bold;
+}
+
+.contact_section {
+    width: 50%;
+}
+
+.cv_section {
+    width: 50%;
+} 
+
+.contact_section {
+    position: relative;
+    display: inline-block;
+    margin-left: 0;
+    padding-left: 0%;
+  }
+  
+  /* Hide checkbox */
+  #toggle {
+    display: none;
+    font-family: "Inter", sans-serif;
+  }
+  
+  /* Button styling */
+  .dropdown-btn {
+    color: #000;
+    padding: 10px 15px;
+    cursor: pointer;
+    display: inline-block;
+    font-family: "Inter", sans-serif;
+    padding: 0;
+  }
+
+  
+  /* Dropdown content (hidden by default) */
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    min-width: 150px;
+  }
+  
+  /* Show dropdown when checkbox is checked */
+  #toggle:checked + .dropdown-btn + .dropdown-content {
+    display: block;
+  }
+  
+  .dropdown-content a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+  }
+  
+  .dropdown-content a:hover {
+    color: #396485;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .num_and_email{
+    color: #000;
+    margin-left: 10px;
+  }
+
+hr {
+    width: 100%;
+    margin-left: 0;
+    border: none;          
+    height: 1px;               
+    background-color: #000;     
+}
+
+
+
+
+
+/* Animation */
+
+@keyframes move {
+    100% {
+      transform: translate3d(0, 0, 1px) rotate(360deg);
+    }
+  }
+  
+
+  .background { 
+    background: rgb(196, 152, 152);
+  }
+
+  .background  > .landing_page_cont {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+  }
+  
+  .ball {
+    position: absolute;
+    width: 20vmin;
+    height: 20vmin;
+    border-radius: 50%;
+    backface-visibility: hidden;
+    animation: move linear infinite;
+  }
+  
+  .ball:nth-child(odd) {
+      color: #A82323;
+      opacity: 0.5;
+
+  }
+  
+  .ball:nth-child(even) {
+      color: #7EACB5;
+      opacity: 0.5;
+
+  }
+  
+  /* Using a custom attribute for variability */
+  .ball:nth-child(1) {
+    top: 77%;
+    left: 88%;
+    animation-duration: 40s;
+    animation-delay: -3s;
+    transform-origin: 16vw -2vh;
+    box-shadow: 40vmin 0 5.703076368487546vmin currentColor;
+  }
+  .ball:nth-child(2) {
+    top: 42%;
+    left: 2%;
+    animation-duration: 53s;
+    animation-delay: -29s;
+    transform-origin: -19vw 21vh;
+    box-shadow: -40vmin 0 5.17594621519026vmin currentColor;
+  }
+  .ball:nth-child(3) {
+    top: 28%;
+    left: 18%;
+    animation-duration: 49s;
+    animation-delay: -8s;
+    transform-origin: -22vw 3vh;
+    box-shadow: 40vmin 0 5.248179047256236vmin currentColor;
+  }
+  .ball:nth-child(4) {
+    top: 50%;
+    left: 79%;
+    animation-duration: 26s;
+    animation-delay: -21s;
+    transform-origin: -17vw -6vh;
+    box-shadow: 40vmin 0 5.279749632220298vmin currentColor;
+  }
+  .ball:nth-child(5) {
+    top: 46%;
+    left: 15%;
+    animation-duration: 36s;
+    animation-delay: -40s;
+    transform-origin: 4vw 0vh;
+    box-shadow: -40vmin 0 5.964309466052033vmin currentColor;
+  }
+  .ball:nth-child(6) {
+    top: 77%;
+    left: 16%;
+    animation-duration: 31s;
+    animation-delay: -10s;
+    transform-origin: 18vw 4vh;
+    box-shadow: 40vmin 0 5.178483653434181vmin currentColor;
+  }
+  .ball:nth-child(7) {
+    top: 22%;
+    left: 17%;
+    animation-duration: 55s;
+    animation-delay: -6s;
+    transform-origin: 1vw -23vh;
+    box-shadow: -40vmin 0 5.703026794398318vmin currentColor;
+  }
+  .ball:nth-child(8) {
+    top: 41%;
+    left: 47%;
+    animation-duration: 43s;
+    animation-delay: -28s;
+    transform-origin: 25vw -3vh;
+    box-shadow: 40vmin 0 5.196265905749415vmin currentColor;
+  }
+  
+
+
+  /* h1 animination */
+.name_section h1
+{
+   text-transform: uppercase;
+   font-family: "Merriweather", serif;
+   text-transform: none;
+  background-image: linear-gradient(
+    -225deg,
+    #928157 0%,
+    #394326 29%,
+    #396485 67%,
+    #BF4646 100%
+  );
+  background-size: auto auto;
+  background-clip: border-box;
+  background-size: 200% auto;
+  color: #fff;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textclip 2s linear infinite;
+  display: inline-block;
+      font-size: 56px;
+}
+
+@keyframes textclip {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* My works page */
+.myworks-container {
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    /* margin: auto; */
+
+  }
+  
+  .myworks-container div {
+    /* margin: 5%; */
+    padding: 30px;
+    font-size: 30px;
+    height: 300px;
+    margin-bottom: 15%;
+  }
+
+  .myworks-container div img {
+    height: 100%;
+    width: 400px;
+  border: 2px solid grey;
+  
+  }
+
+  .myworks-container p {
+    font-size: 16px;
+  }
+
+  .project_title {
+    font-weight: bold;
+    text-decoration: line;
+    text-decoration: underline;
+  }
+
+
+  /* My works buttons  */
+button {
+  background-color: rgb(182, 100, 113);
+  padding: 5px;
+  border-radius: 5px;
+}
+
+button a:hover {
+  color: #396485;
+}
+
+
+
+
+
+/* MEDIA QUERY */
+
+@media screen and (min-width: 480px) and (max-width: 768px) {
+
+ .myworks-container div {
+  margin: auto;
+  margin-bottom: 50%;
+ }
+}
+
+@media (min-width: 768px) and (max-width: 1373px){
+   .myworks-container > div {
+    margin: auto; 
+   margin-bottom: 50%;
+   }
+
+   .myworks-container > div > img {
+  width: 600px;
+  height: 400px;
+ }
+}
